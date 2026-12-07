@@ -1,0 +1,17 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English 8 · Тести</title><link rel="stylesheet" href="quiz.css"></head>
+<body><div class="wrap">
+<h1>Англійська мова 8 клас · Підготовка</h1>
+<div class="sub">Тести за розділом <b>Grammar reference and practice</b> підручника «Prepare 8» (с. 146–153), Units 1–7: present simple і continuous, past simple, ступені порівняння, past continuous, past simple і continuous, some / any, much / many, a few / a little, have to / must / should. Кожен тест: 12 завдань (4 початкового, 4 достатнього, 4 високого рівня), останнє — текст із пропусками. Рекомендований час — 40 хвилин.</div>
+<div class="q"><ol style="font-size:20px;line-height:2;margin:0">
+<li><a href="test1.html">Test 1</a> — Units 1–3: present simple / continuous, past simple, comparatives</li><li><a href="test2.html">Test 2</a> — Units 4–5: past continuous, past simple / continuous</li><li><a href="test3.html">Test 3</a> — Units 6–7: some / any, much / many, a few / a little, must / have to / should</li><li><a href="test4.html">Test 4</a> — повторення Units 1–7</li></ol></div>
+<h2>Результати на цьому пристрої</h2><div id="hist" class="q">Ще немає результатів.</div>
+</div>
+<script>
+try{const a=JSON.parse(localStorage.getItem('engl8gr_results')||'[]');
+if(a.length){const h=document.getElementById('hist');
+h.innerHTML='<table class="hist"><tr><th>Дата</th><th>Тест</th><th>А</th><th>Б</th></tr>'+a.map(r=>`<tr><td>${new Date(r.date).toLocaleString("uk-UA",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}</td><td>${r.title}</td><td>${r.scaleA} / 12</td><td>${r.scaleB} / 12</td></tr>`).join('')+'</table>'+
+'<p style="display:flex;gap:10px;flex-wrap:wrap"><button class="sec" id="exp">Зберегти всі результати у файл</button><button class="danger" id="clr">Очистити результати</button></p>';
+document.getElementById('clr').onclick=()=>{if(confirm('Видалити всі результати на цьому пристрої? Відновити їх не можна.')){localStorage.removeItem('engl8gr_results');location.reload();}};
+document.getElementById('exp').onclick=()=>{const b=new Blob([JSON.stringify(a,null,1)],{type:'application/json'});const l=document.createElement('a');l.href=URL.createObjectURL(b);l.download='engl8gr_all_results.json';l.click();};}}catch(e){}
+</script></body></html>
